@@ -10,7 +10,7 @@ C:\Users\Your Name>python --version
 
 To check if you have python installed on a Linux or Mac, then on linux open the command line or on Mac open the Terminal and type:
 
-python --version
+python 
 
 If you find that you have Python it will be like that:
 
@@ -20,7 +20,3 @@ If you find that you have Python it will be like that:
 Else, it means that that you do not have Python installed on your computer, then you can download it for free from the following website: [(https://www.python.org/)](https://www.python.org/downloads/) 
 
 
-
-
-
-Here's an example of how you can use Python and the Selenium library to locate an element on a webpage by its CSS class, and then update its text:
