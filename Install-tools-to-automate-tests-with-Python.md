@@ -1,8 +1,10 @@
-Python Install# 
+# Python Install 
 
 To check if you have python installed on a Windows PC, search in the start bar by using **cmd**:
 
 ![image](https://user-images.githubusercontent.com/35340661/215068116-8e0e9788-70a1-4b0d-b53a-d0246d6201b1.png)
+
+![image](https://user-images.githubusercontent.com/35340661/215068386-9749c8a2-76c6-4ffe-8200-7578d6bd7e5c.png)
 
 C:\Users\Your Name>python --version
 
@@ -17,9 +19,6 @@ If you find that you have Python it will be like that:
 
 Else, it means that that you do not have Python installed on your computer, then you can download it for free from the following website: [(https://www.python.org/)](https://www.python.org/downloads/) 
 
-
-
-![image](https://user-images.githubusercontent.com/35340661/215068386-9749c8a2-76c6-4ffe-8200-7578d6bd7e5c.png)
 
 
 
